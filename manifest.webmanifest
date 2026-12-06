@@ -1,0 +1,18 @@
+{
+  "name": "Kite Fight: Sky King",
+  "short_name": "Kite Fight",
+  "description": "Fly a real fighter kite over the kite festivals of Dhaka, Ahmedabad, Kathmandu, Lahore and Rio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#11286a",
+  "theme_color": "#11286a",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
